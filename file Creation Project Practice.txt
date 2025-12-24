@@ -1,0 +1,1 @@
+It is the mini project of file creation in node js for practice 

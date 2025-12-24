@@ -1,0 +1,12 @@
+{
+  "name": "project-1",
+  "version": "1.0.0",
+  "description": "Mini Project In Node Js",
+  "license": "ISC",
+  "author": "Hareem Shakeel",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
